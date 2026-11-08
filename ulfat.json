@@ -1,0 +1,266 @@
+{
+  "scores": [
+    {
+      "subject": "Introduction to Python",
+      "student": "mustafa",
+      "category": "Science",
+      "subject_average": 0,
+      "subject_grade": "F",
+      "subject_gpa": 0,
+      "ShowMonoTab": "DEL",
+      "monograph": [
+        {
+          "id": 2,
+          "title": "sign language recognition application",
+          "nic": "No",
+          "amount": 400,
+          "status": "Under Gradation",
+          "student_id": 1,
+          "created_at": "1405-06-21"
+        }
+      ],
+      "attendance": [
+        {
+          "id": 6,
+          "student_id": 1,
+          "month": "Sunbula",
+          "attendees": null,
+          "subject": "Introduction to Python",
+          "teacher": "Ahmad",
+          "time": "4:00 PM",
+          "created_at": "1405-06-23",
+          "name": "mustafa"
+        },
+        {
+          "id": 2,
+          "student_id": 1,
+          "month": "Mizan",
+          "attendees": null,
+          "subject": "Introduction to Python",
+          "teacher": "Ahmad",
+          "time": "4:00 PM",
+          "created_at": "1405-06-09",
+          "name": "mustafa"
+        },
+        {
+          "id": 1,
+          "student_id": 1,
+          "month": "Sunbula",
+          "attendees": "[{\"status\": \"present\", \"full_date\": \"1405-06-09\"}]",
+          "subject": "Introduction to Python",
+          "teacher": "Ahmad",
+          "time": "4:00 PM",
+          "created_at": "1405-06-09",
+          "name": "mustafa"
+        }
+      ],
+      "semesters": [],
+      "homework": [
+        {
+          "id": 2,
+          "student_id": 1,
+          "note": "",
+          "is_completed": false,
+          "created_at": "1405-06-09"
+        }
+      ],
+      "homework_count": 1,
+      "homework_completed_count": 0,
+      "homework_completion_rate": 0
+    },
+    {
+      "subject": "TOFFEL",
+      "student": "mustafa",
+      "category": "Science",
+      "subject_average": 0,
+      "subject_grade": "F",
+      "subject_gpa": 0,
+      "ShowMonoTab": "DEL",
+      "monograph": [
+        {
+          "id": 2,
+          "title": "sign language recognition application",
+          "nic": "No",
+          "amount": 400,
+          "status": "Under Gradation",
+          "student_id": 1,
+          "created_at": "1405-06-21"
+        }
+      ],
+      "attendance": [
+        {
+          "id": 5,
+          "student_id": 1,
+          "month": "Aqrab",
+          "attendees": null,
+          "subject": "TOFFEL",
+          "teacher": "Ahmad Popal",
+          "time": "6:00 PM",
+          "created_at": "1405-06-20",
+          "name": "mustafa"
+        }
+      ],
+      "semesters": [],
+      "homework": [],
+      "homework_count": 0,
+      "homework_completed_count": 0,
+      "homework_completion_rate": 0
+    },
+    {
+      "subject": "IRC",
+      "student": "mustafa",
+      "category": "English",
+      "subject_average": 88,
+      "subject_grade": "B",
+      "subject_gpa": 3,
+      "ShowMonoTab": "IRC",
+      "monograph": [
+        {
+          "id": 2,
+          "title": "sign language recognition application",
+          "nic": "No",
+          "amount": 400,
+          "status": "Under Gradation",
+          "student_id": 1,
+          "created_at": "1405-06-21"
+        }
+      ],
+      "attendance": [
+        {
+          "id": 4,
+          "student_id": 1,
+          "month": "Sunbula",
+          "attendees": "[{\"status\": \"present\", \"full_date\": \"1405-06-09\"}]",
+          "subject": "IRC",
+          "teacher": "Ahmad Popal",
+          "time": "5:00 PM",
+          "created_at": "1405-06-09",
+          "name": "mustafa"
+        },
+        {
+          "id": 3,
+          "student_id": 1,
+          "month": "Aqrab",
+          "attendees": "[{\"status\": \"present\", \"full_date\": \"1405-06-09\"}]",
+          "subject": "IRC",
+          "teacher": "Ahmad Popal",
+          "time": "5:00 PM",
+          "created_at": "1405-06-09",
+          "name": "mustafa"
+        }
+      ],
+      "semesters": [
+        {
+          "semester_name": "First Semester",
+          "semester_avg": 88,
+          "semester_grade": "B",
+          "scores": [
+            {
+              "id": 1,
+              "semester": "First Semester",
+              "chance": "First Chance",
+              "score": "88.00",
+              "subject": "IRC",
+              "teacher": "Ahmad Popal",
+              "time": "5:00 PM",
+              "category": "English",
+              "student_id": 1,
+              "created_at": "1405-06-09"
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "id": 3,
+          "student_id": 1,
+          "note": "Create at least 5 sentences for each past verb of this week lesson.",
+          "is_completed": false,
+          "created_at": "1405-06-09"
+        },
+        {
+          "id": 1,
+          "student_id": 1,
+          "note": "memorize all the vocubulaies of the first book",
+          "is_completed": false,
+          "created_at": "1405-06-09"
+        }
+      ],
+      "homework_count": 2,
+      "homework_completed_count": 0,
+      "homework_completion_rate": 0
+    }
+  ],
+ 
+"new_courses": [
+    {
+      "id": 4,
+      "image_path": "executorch.png",
+      "title": "Deep Learning",
+      "description": "maiores dolor possimus nemo quia numquam nesciunt",
+      "start_at": "2027-09-30",
+      "category": "Computer",
+      "created_at": "2026-09-16"
+    },
+    {
+      "id": 2,
+      "image_path": "executorch.png",
+      "title": "Java Programming",
+      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+      "start_at": "2026-09-30",
+      "category": "Computer",
+      "created_at": "2026-09-15"
+    },
+    {
+      "id": 3,
+      "image_path": "people-with.jpg",
+      "title": "Intro to PyTorch",
+      "description": "eligendi dolorum veritatis ea autem doloribus",
+      "start_at": "2026-10-23",
+      "category": "Computer",
+      "created_at": "2026-09-15"
+    },
+    {
+      "id": 1,
+      "image_path": "5-ways-to-improve-your-course.png",
+      "title": "Android Programming",
+      "description": "Advanced Vision Applications with Deep Learning & Transformers via OpenCV University",
+      "start_at": "2026-10-22",
+      "category": "Computer",
+      "created_at": "2026-09-01"
+    }
+  ],
+
+ "pdfs": [
+    {
+      "id": 3,
+      "file_path": "1789406428_secend.pdf",
+      "file_name": "C",
+      "category": "Textbook",
+      "teacher": "Ahmad",
+      "time": "4:00 PM",
+      "course": "Introduction to Python",
+      "created_at": "1405-06-23"
+    },
+    {
+      "id": 2,
+      "file_path": "1789396719_Free Lancing Training Final Report.pdf",
+      "file_name": "App Test",
+      "category": "Course Material",
+      "teacher": "Ahmad",
+      "time": "4:00 PM",
+      "course": "Introduction to Python",
+      "created_at": "1405-06-23"
+    },
+    {
+      "id": 1,
+      "file_path": "1788214730_Mustafa.pdf",
+      "file_name": "What is GANs",
+      "category": "Course Material",
+      "teacher": "Ahmad",
+      "time": "5:00 PM",
+      "course": "Introduction to Python",
+      "created_at": "1405-06-09"
+    }
+  ]
+}
