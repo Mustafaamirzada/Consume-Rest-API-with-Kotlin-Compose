@@ -131,12 +131,12 @@ sequenceDiagram
     participant DB as Room
     participant UI as Compose
 
-    Note over VM: init { refresh() }
+    Note over VM: refresh() on init
     VM->>VM: SyncState = Loading
     VM->>R: syncScores()
     R->>API: GET /scores
     API-->>R: List<Score>
-    R->>DB: @Transaction { deleteAll(); insertAll(mapped) }
+    R->>DB: replaceAll() - atomic delete + insert
     DB-->>R: Flow emits new list
     R-->>VM: StateFlow update
     VM->>VM: SyncState = Success
